@@ -157,7 +157,7 @@ def tprint(
     :param sep: line separator char
     :param space: space between characters
     :param mode: printing effect mode
-    :param delay: finite, non-negative delay between effects
+    :param delay: delay between effects
     """
     if mode not in ["instant", "line", "char"]:
         raise artError(PRINT_MODE_ERROR)
@@ -397,7 +397,7 @@ def set_default(
     :param sep: line separator char
     :param space: space between characters
     :param mode: printing effect mode (only tprint)
-    :param delay: finite, non-negative delay between effects (only tprint)
+    :param delay: delay between effects (only tprint)
     :param __detailed_return: flag for returning the font and the decoration
     """
     if not isinstance(font, str):
