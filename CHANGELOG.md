@@ -5,8 +5,6 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
-### Fixed
-- Avoid an IndexError when rendering blank glyphs with an empty line separator
 ### Changed
 - CLI warning message bug fixed
 - Python typing features added to all modules
@@ -25,6 +23,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - `indirect_font` function modified
 - Parameter validation added to `text2art` function
 - Parameter validation added to `tprint` function
+- Empty line separator rendering bug fixed
 ## [6.5] - 2025-04-12
 ### Added
 - 1 new 1-line-art
