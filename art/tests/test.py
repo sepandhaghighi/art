@@ -4801,10 +4801,34 @@ art.art.artError: Invalid printing mode. It should be 'instant', or 'line', or '
 Traceback (most recent call last):
         ...
 art.art.artError: The 'delay' type must be int or float.
+>>> tprint("test", mode="line", delay=-1)
+Traceback (most recent call last):
+        ...
+art.art.artError: The 'delay' must be finite and non-negative.
+>>> tprint("test", mode="line", delay=float("inf"))
+Traceback (most recent call last):
+        ...
+art.art.artError: The 'delay' must be finite and non-negative.
+>>> tprint("test", mode="line", delay=float("nan"))
+Traceback (most recent call last):
+        ...
+art.art.artError: The 'delay' must be finite and non-negative.
 >>> set_default(delay="22")
 Traceback (most recent call last):
         ...
 art.art.artError: The 'delay' type must be int or float.
+>>> set_default(delay=-1)
+Traceback (most recent call last):
+        ...
+art.art.artError: The 'delay' must be finite and non-negative.
+>>> set_default(delay=float("inf"))
+Traceback (most recent call last):
+        ...
+art.art.artError: The 'delay' must be finite and non-negative.
+>>> set_default(delay=float("nan"))
+Traceback (most recent call last):
+        ...
+art.art.artError: The 'delay' must be finite and non-negative.
 >>> random.seed(200)
 >>> Art = text2art("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!\"#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789","rnd-small")
 >>> random.seed(800)
