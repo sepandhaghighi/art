@@ -106,7 +106,7 @@ def text2art(
         raise artError(SEP_TYPE_ERROR)
     if not isinstance(space, int):
         raise artError(SPACE_TYPE_ERROR)
-    text = (' ' * space).join(text)
+    text = "\n".join((' ' * space).join(line) for line in text.split("\n"))
     text_temp = text
     font = font.lower()
     if font != "mix":
