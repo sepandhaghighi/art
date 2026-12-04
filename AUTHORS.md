@@ -17,6 +17,7 @@
 - [@GreedyC](https://github.com/GreedyC)
 - [@Master-Norna](https://github.com/Master-Norna)
 - [@jwalith4418-Mj](https://github.com/jwalith4418-Mj)
+- [@Rajvira10](https://github.com/Rajvira10)
 
 
 ++ **Graphic designer**
