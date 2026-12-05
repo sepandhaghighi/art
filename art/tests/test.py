@@ -7,6 +7,18 @@
 >>> import string
 >>> from unittest.mock import patch
 >>> from art.__main__ import main
+>>> text2art("@", font="tarty1", sep="")
+''
+>>> text2art("@\n@", font="tarty1", sep="")
+''
+>>> text2art("@", font="tarty4", sep="")
+''
+>>> text2art("@\n@", font="tarty4", sep="")
+''
+>>> text2art("@", font="tarty5", sep="")
+''
+>>> text2art("@\n@", font="tarty5", sep="")
+''
 >>> encoding_error = UnicodeEncodeError("ascii", "\u2603", 0, 1, "test")
 >>> with patch("sys.argv", ["art", "text", "test", "block"]), patch("art.__main__.tprint", side_effect=encoding_error):
 ...     main()
