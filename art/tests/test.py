@@ -3,6 +3,8 @@
 >>> import os
 >>> import random
 >>> import sys
+>>> import shutil
+>>> import zipfile
 >>> from art import *
 >>> import string
 >>> from unittest.mock import patch
@@ -4938,8 +4940,6 @@ True
 ...	    result.append(t["Status"])
 >>> all(result)
 True
->>> import shutil
->>> import zipfile
 >>> with patch("sys.argv", ["art", "all", "first"]):
 ...     main()
 Generating . . .
