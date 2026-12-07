@@ -19,5 +19,6 @@
 - [@jwalith4418-Mj](https://github.com/jwalith4418-Mj)
 - [@2031814001yuyue-tech](https://github.com/2031814001yuyue-tech)
 
+- [@cwittenberg](https://github.com/cwittenberg)
 
 ++ **Graphic designer**

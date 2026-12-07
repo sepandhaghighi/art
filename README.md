@@ -854,6 +854,10 @@ Just send your text to one of these bots. 👇👇👇👇
 
 2. ART also can be used online in [ascii-generator.site](https://ascii-generator.site/), a Django website by [hermanTenuki](https://github.com/hermanTenuki)	
 
+3. Run the existing `art_profile.py` gallery in your browser to see ASCII font samples and one-line arts:
+
+[![Run now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/sepandhaghighi/art?entrypoint=art_profile.py)
+
 ### Screen record		
 
 
