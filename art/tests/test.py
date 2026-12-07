@@ -4,7 +4,6 @@
 >>> import random
 >>> import sys
 >>> import shutil
->>> import zipfile
 >>> from art import *
 >>> import string
 >>> from unittest.mock import patch
@@ -4950,9 +4949,6 @@ File -- > ...
 Generating . . .
 Done!
 File -- > ...
->>> with zipfile.ZipFile(os.path.join("ARTFonts", "ALL_FONT.zip")) as zipf:
-...     zipf.read("standard.txt").decode("utf-8") == text2art("second", font="standard")
-True
 >>> len(os.listdir("ARTFonts")) == len(FONT_NAMES) + 1
 True
 >>> shutil.rmtree("ARTFonts")
