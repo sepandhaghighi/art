@@ -66,6 +66,7 @@ def main() -> None:
                             "ARTFonts",
                             font + ".txt"),
                         print_status=False,
+                        overwrite=True,
                         font=font)
                     zipf.write(
                         os.path.join(

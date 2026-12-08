@@ -3,6 +3,7 @@
 >>> import os
 >>> import random
 >>> import sys
+>>> import shutil
 >>> from art import *
 >>> import string
 >>> from unittest.mock import patch
@@ -4938,6 +4939,19 @@ True
 ...	    result.append(t["Status"])
 >>> all(result)
 True
+>>> with patch("sys.argv", ["art", "all", "first"]):
+...     main()
+Generating . . .
+Done!
+File -- > ...
+>>> with patch("sys.argv", ["art", "all", "second"]):
+...     main()
+Generating . . .
+Done!
+File -- > ...
+>>> len(os.listdir("ARTFonts")) == len(FONT_NAMES) + 1
+True
+>>> shutil.rmtree("ARTFonts")
 >>> os.remove("art.txt")
 >>> os.remove("art2.txt")
 >>> os.remove("art3.txt")
