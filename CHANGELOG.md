@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Changed
 - CLI warning message bug fixed
 - `text2art` multi-line `space` alignment bug fixed
+- CLI `all` mode stale font files bug fixed
 - Python typing features added to all modules
 - `mode` parameter added to `tprint` function
 - `delay` parameter added to `tprint` function
@@ -19,6 +20,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - `Python 3.15` added to `test.yml`
 - Dependencies structure modified
 - Test system modified
+- Build system modified
 - `README.md` modified
 - `tsave` function modified
 - `indirect_font` function modified
