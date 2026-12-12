@@ -3,6 +3,7 @@
 from pathlib import Path
 from typing import List, Dict, Optional, Union, Any
 import os
+import re
 import math
 import random
 import time
@@ -106,7 +107,9 @@ def text2art(
         raise artError(SEP_TYPE_ERROR)
     if not isinstance(space, int):
         raise artError(SPACE_TYPE_ERROR)
-    text = (' ' * space).join(text)
+    lines = re.split(r"(\r\n|\n)", text)
+    lines[::2] = [(' ' * space).join(line) for line in lines[::2]]
+    text = "".join(lines)
     text_temp = text
     font = font.lower()
     if font != "mix":

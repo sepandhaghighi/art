@@ -176,6 +176,18 @@ art.art.artError: The 'sep' type must be str.
 |_| |_|      |_____|        |_|
 <BLANKLINE>
 <BLANKLINE>
+>>> expected = (
+...     '         _     \n'
+...     '  __ _  | |__  \n'
+...     " / _` | | '_ \\ \n"
+...     '| (_| | | |_) |\n'
+...     ' \\__,_| |_.__/ \n'
+...     '               \n'
+... ) * 2
+>>> text2art("ab\nab", font="standard", space=1) == expected
+True
+>>> text2art("ab\r\nab", font="standard", space=1) == expected
+True
 >>> font_list(mode="ascii")
 1943 :
 #### ##  ### ###   ## ##   #### ##
