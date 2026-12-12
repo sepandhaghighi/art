@@ -20,6 +20,12 @@
 ''
 >>> text2art("@\n@", font="tarty5", sep="")
 ''
+>>> text2art("a\nb", font="digital", sep="<br>")
+'+-+<br>|a|<br>+-+<br>+-+<br>|b|<br>+-+<br>'
+>>> text2art("a\nb\nc", font="term", sep="|")
+'a|b|c|'
+>>> text2art("a-\nb", font="h4k3r", sep="-")
+'4--8'
 >>> encoding_error = UnicodeEncodeError("ascii", "\u2603", 0, 1, "test")
 >>> with patch("sys.argv", ["art", "text", "test", "block"]), patch("art.__main__.tprint", side_effect=encoding_error):
 ...     main()

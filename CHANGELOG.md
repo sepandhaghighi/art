@@ -26,6 +26,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Parameter validation added to `text2art` function
 - Parameter validation added to `tprint` function
 - Empty line separator rendering bug fixed
+- Custom line separator multi-line rendering bug fixed
 ## [6.5] - 2025-04-12
 ### Added
 - 1 new 1-line-art
