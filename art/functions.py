@@ -69,7 +69,7 @@ def __word2art(
             temp = temp + item[i]
         result_list.append(temp)
     result = (splitter).join(result_list)
-    if not result.endswith("\n") and next_word:
+    if result_list[-1] and next_word:
         result += splitter
     return result
 
