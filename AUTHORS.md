@@ -19,6 +19,7 @@
 - [@jwalith4418-Mj](https://github.com/jwalith4418-Mj)
 - [@2031814001yuyue-tech](https://github.com/2031814001yuyue-tech)
 - [@Rajvira10](https://github.com/Rajvira10)
+- [@joy670](https://github.com/joy670)
 
 
 ++ **Graphic designer**
