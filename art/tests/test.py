@@ -27,6 +27,22 @@
 >>> with patch("sys.argv", ["art", "shape", "happy"]), patch("art.__main__.aprint", side_effect=encoding_error):
 ...     main()
 [Warning] 'happy' art is not printable in this environment.
+>>> font_list(mode="asci")
+Traceback (most recent call last):
+        ...
+art.art.artError: Invalid list mode. It should be 'all', or 'ascii', or 'non-ascii'.
+>>> font_list(mode=123)
+Traceback (most recent call last):
+        ...
+art.art.artError: Invalid list mode. It should be 'all', or 'ascii', or 'non-ascii'.
+>>> art_list(mode="bogus")
+Traceback (most recent call last):
+        ...
+art.art.artError: Invalid list mode. It should be 'all', or 'ascii', or 'non-ascii'.
+>>> art_list(mode=None)
+Traceback (most recent call last):
+        ...
+art.art.artError: Invalid list mode. It should be 'all', or 'ascii', or 'non-ascii'.
 >>> lprint(length=10, height=1, char="#")
 ##########
 >>> lprint(length=15, height=2, char="*")

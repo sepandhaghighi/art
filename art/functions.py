@@ -18,7 +18,7 @@ from .params import ART_ENVIRONMENT_WARNING, FONT_ENVIRONMENT_WARNING, FONT_OR_D
 from .params import DECORATION_TYPE_ERROR, TEXT_TYPE_ERROR, FONT_TYPE_ERROR, CHR_IGNORE_TYPE_ERROR, FILE_TYPE_ERROR
 from .params import PRINT_STATUS_TYPE_ERROR, OVERWRITE_TYPE_ERROR, SEP_TYPE_ERROR, SPACE_TYPE_ERROR
 from .params import DETAILED_RETURN_TYPE_ERROR, ART_TYPE_ERROR, NUMBER_TYPE_ERROR, ART_NAME_ERROR
-from .params import LINE_LENGTH_ERROR, LINE_HEIGHT_ERROR, CHAR_TYPE_ERROR, PRINT_MODE_ERROR, DELAY_ERROR
+from .params import LINE_LENGTH_ERROR, LINE_HEIGHT_ERROR, CHAR_TYPE_ERROR, PRINT_MODE_ERROR, DELAY_ERROR, LIST_MODE_ERROR
 from .params import LINE_HSPACE_ERROR, LINE_VSPACE_ERROR
 from .params import DEFAULT_DELAY
 from .params import DELAY_VALUE_ERROR
@@ -472,6 +472,8 @@ def font_list(text: str = "test", mode: str = "all") -> None:
     :param text : input text
     :param mode: fonts mode (all, ascii, non-ascii)
     """
+    if not isinstance(mode, str) or mode.lower() not in ["all", "ascii", "non-ascii"]:
+        raise artError(LIST_MODE_ERROR)
     fonts = set(FONT_NAMES)
     if mode.lower() == "ascii":
         fonts = fonts - set(NON_ASCII_FONTS)
@@ -489,6 +491,8 @@ def art_list(mode: str = "all") -> None:
 
     :param mode: fonts mode (all, ascii, non-ascii)
     """
+    if not isinstance(mode, str) or mode.lower() not in ["all", "ascii", "non-ascii"]:
+        raise artError(LIST_MODE_ERROR)
     arts = set(ART_NAMES)
     if mode.lower() == "ascii":
         arts = arts - set(NON_ASCII_ARTS)
