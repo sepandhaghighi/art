@@ -20,6 +20,7 @@ DEFAULT_DELAY = 0.5  # pragma: no cover
 ART_TYPE_ERROR = "The 'artname' type must be str."
 ART_NAME_ERROR = "Invalid art name."
 PRINT_MODE_ERROR = "Invalid printing mode. It should be 'instant', or 'line', or 'char'."
+LIST_MODE_ERROR = "Invalid list mode. It should be 'all', or 'ascii', or 'non-ascii'."
 DELAY_ERROR = "The 'delay' type must be int or float."
 DELAY_VALUE_ERROR = "The 'delay' must be finite and non-negative."
 NUMBER_TYPE_ERROR = "The 'number' type must be int."
