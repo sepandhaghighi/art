@@ -6,6 +6,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 ### Changed
+- Invalid `mode` in `font_list` and `art_list` functions bug fixed
 - CLI warning message bug fixed
 - CLI `all` mode stale font files bug fixed
 - Python typing features added to all modules
