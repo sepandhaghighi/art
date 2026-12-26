@@ -342,6 +342,12 @@ def tsave(
     try:
         if not isinstance(text, str):
             raise Exception(TEXT_TYPE_ERROR)
+        if not isinstance(filename, str):
+            raise Exception(FILE_TYPE_ERROR)
+        if not isinstance(print_status, bool):
+            raise Exception(PRINT_STATUS_TYPE_ERROR)
+        if not isinstance(overwrite, bool):
+            raise Exception(OVERWRITE_TYPE_ERROR)
         path = Path(filename)
         if path.suffix:
             name = str(path.with_suffix(""))

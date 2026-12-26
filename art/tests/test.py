@@ -4735,6 +4735,23 @@ art.art.artError: The 'space' type must be int.
 "The 'text' type must be str."
 >>> Data["Status"]
 False
+>>> Data=tsave("test",filename=22)
+>>> Data["Message"]
+"The 'filename' type must be str."
+>>> Data["Status"]
+False
+>>> Data=tsave("test",filename="invalid_print_status.txt",print_status="no")
+>>> Data["Message"]
+"The 'print_status' type must be bool."
+>>> Data["Status"]
+False
+>>> os.path.exists("invalid_print_status.txt")
+False
+>>> Data=tsave("overwrite_attempt",filename="art.txt",overwrite="no")
+>>> Data["Message"]
+"The 'overwrite' type must be bool."
+>>> Data["Status"]
+False
 >>> tprint(22,font = DEFAULT_FONT,chr_ignore=True)
 Traceback (most recent call last):
         ...
